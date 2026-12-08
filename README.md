@@ -1,4 +1,4 @@
-<img width="1200" height="752" alt="image" src="https://github.com/user-attachments/assets/7430a86d-67ac-46e5-99cb-0816ce073a9d" /># HILL CIPHER
+# HILL CIPHER
 HILL CIPHER
 EX. NO: 3 AIM:
  
